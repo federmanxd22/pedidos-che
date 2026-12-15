@@ -261,5 +261,5 @@ TP 1/
 ---
 
 ### 3.3 Tablero de Gestión (Kanban) y Flujo Grupal
-- **Enlace al tablero Kanban:** `PENDIENTE — Pegar aquí la URL de GitHub Projects o Trello del equipo`
+- **Enlace al tablero Kanban:** `https://github.com/users/federmanxd22/projects/1`
 - En [`docs/kanban-guia.md`](docs/kanban-guia.md) se encuentra el listado de tareas priorizadas y listas para asignar a los integrantes del grupo en las columnas **Backlog / Por hacer / En progreso / En revisión / Hecho**, junto con los pasos para subir commits de todos los miembros del equipo.
